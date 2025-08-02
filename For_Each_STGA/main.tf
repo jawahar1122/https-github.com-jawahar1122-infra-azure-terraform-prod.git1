@@ -6,7 +6,7 @@ variable "rg_name" {
 
   default     = ["TXT-ResourceGroup",
                  "TXT-ResourceGroup2",
-                 "TXT-ResourceGroup3"]
+                 "TXT-ResourceGroup3", "TXT-ResourceGroup4",]
   }
 
 variable "location" {
@@ -15,7 +15,8 @@ variable "location" {
   default     = [
     "West Europe",
     "East US",
-    "Central US"
+    "Central US",
+    "Central India",
   ]
 }
 
